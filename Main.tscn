@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://blm3vni5h4e1m"]
+
+[ext_resource type="PackedScene" uid="uid://bxv0jtplwirv2" path="res://Anatta.tscn" id="1_glv2v"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Anatta" parent="." instance=ExtResource("1_glv2v")]
